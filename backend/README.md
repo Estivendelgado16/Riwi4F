@@ -3,16 +3,16 @@
 
 ![alt text](./imgs/image.png)
 
-API backend para gestión de clientes con soporte para migración de datos desde archivos CSV.
+Backend API for customer management with support for data migration from CSV files.
 
-## 🚀 Características
+## Características
 
-- **CRUD completo** de clientes (Create, Read, Update, Delete)
-- **Migración de datos** desde archivos CSV
-- **Conexión dual** a MySQL y MongoDB
-- **Subida de archivos** con Multer
+- **full CRUD** of customers (Create, Read, Update, Delete)
+- **data migration** from CSV files
+- **Dual database connection** Dual database connection
+- **to MySQL and MongoDB** File uploads
 
-## 📁 Estructura del Proyecto
+## Project structure
 
 ```
 backend/
@@ -34,16 +34,16 @@ backend/
 └── README.md                     
 ```
 
-## Instalación
+## Installation
 
-1. **Clonar el repositorio**
-2. **Instalar dependencias:**
+1. **Clone the repository**
+2. **Install dependecies:**
    ```bash
    cd backend
    npm install
    ```
 
-3. **Configurar variables de entorno** (crear archivo `.env`):
+3. **using Multer** (create `.env` file):
    ```env
    # Puerto
    PORT=3000
@@ -51,7 +51,7 @@ backend/
    # MySQL
    MYSQL_HOST=localhost
    MYSQL_USER=estiven16
-   MYSQL_PASSWORD=tu_password
+   MYSQL_PASSWORD=
    MYSQL_DB=megaStore_global
 
    # MongoDB 
@@ -60,7 +60,7 @@ backend/
 
 `
 
-## Iniciar el Servidor
+## Start server
 
 ```bash
 cd backend
@@ -70,24 +70,24 @@ node src/server.js
 
 ## Endpoints API
 
-### CRUD de Clientes
+### CRUD of the customer
 
 
 
-| `POST` | `/api/customers` | Crear cliente |
-| `GET` | `/api/customers` | Obtener todos los clientes |
-| `GET` | `/api/customers/:id` | Obtener cliente por ID |
-| `PUT` | `/api/customers/:id` | Actualizar cliente |
-| `DELETE` | `/api/customers/:id` | Eliminar cliente |
+| `POST` | `/api/customers` | Create customers |
+| `GET` | `/api/customers` | get all customer |
+| `GET` | `/api/customers/:id` | get customer by ID |
+| `PUT` | `/api/customers/:id` | update customer |
+| `DELETE` | `/api/customers/:id` | delete customer |
 
-### Migración
+### Migration 
 
 
-| `POST` | `/api/upload-clientes` | Subir archivo CSV con clientes |
+| `POST` | `/api/upload-clientes` | create a .env file |
 
 ---
 
-### Ejemplo: Crear Cliente
+### example: Create customer
 
 **Request:**
 ```http
